@@ -1,0 +1,12 @@
+def calculate(expression):
+    return eval(expression)
+
+
+while True:
+    expression = input("Введіть приклад: ")
+
+    try:
+        result = calculate(expression)
+        print("Результат:", result)
+    except Exception:
+        print("Помилка!")
